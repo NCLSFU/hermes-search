@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# venv
+.venv/
+venv/
+env/
+
+# 缓存
+temp/backup-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 测试临时
+.pytest_cache/
+.coverage
+htmlcov/
